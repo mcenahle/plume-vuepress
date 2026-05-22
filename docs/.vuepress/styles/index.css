@@ -147,3 +147,13 @@ code {
     border-radius: 4px;
     font-family: 'JetBrainsMono-Regular';
 }
+
+:is(.vp-external-link-icon, .vp-doc a[href*="://"], .vp-doc a[target=_blank])::after {
+    --icon: url("https://mcenahle.com/icons/external-link.svg");
+    width: 0.9em;
+    height: 0.9em;
+    margin-left: 0.18em;
+    background: currentcolor;
+    -webkit-mask-image: var(--icon);
+    mask-image: var(--icon);
+}
